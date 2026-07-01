@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARAFAT FASHION PREMIUM</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <p class="eyebrow brand-name">
+          <span class="brand-initial brand-initial--a">A</span>rafat 
+          <span class="brand-initial brand-initial--f">F</span>ashion 
+          <span class="brand-initial brand-initial--p">P</span>remium
+        </p>
+        <h1>Responsabilité, confiance et style</h1>
+      </div>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Afficher le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#home">Accueil</a>
+        <a href="#products">Mode</a>
+        <a href="#collections">Voitures</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="cart-button" class="cart-button">Panier (<span id="cart-count">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Boutique premium</p>
+        <h2>Vêtements et voitures de collection</h2>
+        <p>Découvrez une sélection haut de gamme conçue avec responsabilité et confiance, pour une expérience shopping digne d’un service premium.</p>
+        <div class="hero-actions">
+          <a href="#products" class="primary-button">Voir les offres</a>
+          <button class="secondary-button">Nouvelle sélection</button>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Mode et voitures" />
+      </figure>
+    </section>
+
+    <section class="category-menu" id="collections">
+      <button class="category-button active" data-category="all">Tous</button>
+      <button class="category-button" data-category="Femme">Mode Femme</button>
+      <button class="category-button" data-category="Homme">Mode Homme</button>
+      <button class="category-button" data-category="Accessoires">Accessoires</button>
+      <button class="category-button" data-category="Manteaux">Manteaux</button>
+      <button class="category-button" data-category="Voitures">Voitures</button>
+    </section>
+
+    <section class="products-section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Sélection exclusive</p>
+          <h2>Nos articles populaires</h2>
+        </div>
+        <p class="section-description">Filtrez par catégorie pour trouver votre tenue idéale.</p>
+      </div>
+      <div id="products" class="product-grid"></div>
+    </section>
+
+    <aside id="cart-panel" class="cart-panel hidden">
+      <div class="cart-header">
+        <h2>Votre panier</h2>
+        <button id="close-cart" class="close-cart">Fermer</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total : <span id="cart-total">0</span> €</div>
+        <button id="checkout-button" class="checkout-button">Valider la commande</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 ARAFAT FASHION PREMIUM. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
